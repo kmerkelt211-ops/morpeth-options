@@ -669,7 +669,7 @@ const COURSES = [
   {
     title:         "Photography",
     type:          "GCSE",
-    years:         [10, 11],
+    years:         [11],
     examBoard:     "Edexcel",
     youtube:       "coming soon",
     videoLength:   "",
