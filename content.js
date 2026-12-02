@@ -32,7 +32,7 @@
    or   ""             (empty) if there will be no video.
 
   SECTIONS IN THIS FILE (search for the name to jump to it)
-   1. SETTINGS     the booklet PDF and the intro line at the top
+   1. SETTINGS     the booklet PDF, the online choices form and the intro line
    2. WELCOME      the opening statement
    3. HOW_CHOICES  the "How choices work" box
    4. KEY_DATES    the key dates timeline
@@ -53,6 +53,11 @@ const SETTINGS = {
   // The Choices booklet. Put the PDF next to index.html and type its exact file name here.
   bookletFile:  "Morpeth-KS4-Choices-Booklet-2027-28.pdf",
   bookletInfo:  "PDF, 42 pages, 4 MB",
+  bookletCover: "booklet-cover.jpg",          // picture of the front cover, next to index.html. "" to hide it.
+
+  // The online choices form. Paste the link here. Use "" to hide the buttons (e.g. once the form has closed).
+  choicesForm:     "https://docs.google.com/forms/d/e/1FAIpQLSdIxu_NzjbxrlFM0pN-YvlpLXdOajxutL55lcPeb-17KVDVxA/viewform",
+  choicesFormInfo: "Deadline: 10 Dec",
 };
 
 
@@ -61,6 +66,13 @@ const SETTINGS = {
    ====================================================================== */
 const WELCOME = {
   label:     "To pupils and families",
+
+  // A short video message shown under the headline. People click it to play.
+  // Paste the YouTube link when it's ready. "coming soon" shows a placeholder, "" hides it.
+  video:        "coming soon",
+  videoCaption: "Watch: a message about Key Stage 4 Choices",
+  videoLength:  "",
+
   headline:  "We are delighted to launch the Key Stage 4 Choices process - an important moment, when you can begin to *shape the subjects you study* next year.",
   paragraphs: [
     "At Morpeth, we look forward to working in partnership with you and your family to make sure you make the right choices to fulfil your potential. Although each year group is at a different stage, the aim is the same for everyone: to help *you* make choices that suit *you*. Every pupil is different, and your interests and strengths matter.",
@@ -669,7 +681,7 @@ const COURSES = [
   {
     title:         "Photography",
     type:          "GCSE",
-    years:         [11],
+    years:         [10,11],
     examBoard:     "Edexcel",
     youtube:       "https://youtu.be/5d58lAmAy-0",
     videoLength:   "",
