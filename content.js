@@ -91,7 +91,7 @@ const HOW_CHOICES = {
    ====================================================================== */
 const KEY_DATES = [
   { date: "26 Nov - 4 Dec",  what: "Assemblies and coaching circle activities" },
-  { date: "Mon 7 Dec",       what: "Choices deadline - complete the online choices form", deadline: true },
+  { date: "Thu 10 Dec",       what: "Choices deadline - complete the online choices form", deadline: true },
   { date: "19 Jan",          what: "Choices Day: meet your coach with your parent or carer" },
   { date: "w/b 8 Mar",       what: "Choices shared with families" },
   { date: "19 Mar",          what: "Deadline to request changes" },
