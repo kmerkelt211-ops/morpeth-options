@@ -69,7 +69,7 @@ const WELCOME = {
 
   // A short video message shown under the headline. People click it to play.
   // Paste the YouTube link when it's ready. "coming soon" shows a placeholder, "" hides it.
-  video:        "coming soon",
+  video:        "https://youtu.be/CatzW8kfbi4",
   videoCaption: "Watch: a message about Key Stage 4 Choices",
   videoLength:  "",
 
