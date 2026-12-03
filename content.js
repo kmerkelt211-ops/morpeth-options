@@ -52,7 +52,7 @@ const SETTINGS = {
 
   // The Choices booklet. Put the PDF next to index.html and type its exact file name here.
   bookletFile:  "Morpeth-KS4-Choices-Booklet-2027-28.pdf",
-  bookletInfo:  "PDF, 42 pages, 4 MB",
+  bookletInfo:  "PDF, 40 pages, 2.6 MB",
   bookletCover: "booklet-cover.jpg",          // picture of the front cover, next to index.html. "" to hide it.
 
   // The online choices form. Paste the link here. Use "" to hide the buttons (e.g. once the form has closed).
@@ -71,7 +71,7 @@ const WELCOME = {
   // Paste the YouTube link when it's ready. "coming soon" shows a placeholder, "" hides it.
   video:        "https://youtu.be/CatzW8kfbi4",
   videoCaption: "Watch: a message about Key Stage 4 Choices",
-  videoLength:  "",
+  videoLength:  "8:11",
 
   headline:  "We are delighted to launch the Key Stage 4 Choices process - an important moment, when you can begin to *shape the subjects you study* next year.",
   paragraphs: [
